@@ -1,0 +1,132 @@
+body{
+  font-family: Arial;
+  margin:0;
+  background:#f5f5f5;
+  direction:rtl;
+}
+
+/* القسم العلوي */
+.hero{
+  background:#344772;
+  color:white;
+  text-align:center;
+  padding:80px 20px;
+}
+
+.hero h1{
+  font-size:50px;
+  margin-bottom:10px;
+}
+
+/* قسم عن الفندق */
+.about{
+  display:flex;
+  align-items:center;
+  justify-content:space-around;
+  padding:60px;
+  background:white;
+}
+
+.about-text{
+  width:40%;
+  font-size:18px;
+}
+
+.about-image img{
+  width:400px;
+  max-width:100%; /* مهم */
+  border-radius:20px;
+  box-shadow:0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* المميزات */
+.features{
+  text-align:center;
+  padding:60px;
+}
+
+.features h2{
+  color:#ff4d8d;
+  margin-bottom:40px;
+}
+
+.features-box{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.feature{
+  background:white;
+  padding:25px;
+  width:200px;
+  border-radius:15px;
+  box-shadow:0 8px 15px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.feature:hover{
+  transform:scale(1.05);
+}
+
+/* زر الهوم */
+.Home{ 
+  position: fixed; 
+  top: 20px; 
+  left: 20px; 
+  font-size: 24px; 
+  text-decoration: none; 
+  padding: 10px; 
+  box-shadow: 0 0 8px black ; 
+  background:white;
+  border-radius:10px;
+}
+
+/* ===================== */
+/* 📱 الموبايل */
+/* ===================== */
+@media (max-width: 768px){
+
+  .hero{
+    padding:50px 15px;
+  }
+
+  .hero h1{
+    font-size:28px;
+  }
+
+  .about{
+    flex-direction:column; /* أهم تعديل */
+    padding:30px 15px;
+    text-align:center;
+  }
+
+  .about-text{
+    width:100%; /* مهم */
+    font-size:16px;
+    margin-bottom:20px;
+  }
+
+  .about-image img{
+    width:90%;
+  }
+
+  .features{
+    padding:30px 15px;
+  }
+
+  .features h2{
+    font-size:22px;
+  }
+
+  .feature{
+    width:90%;
+    max-width:250px;
+  }
+
+  .Home{
+    font-size:18px;
+    padding:8px;
+  }
+}
